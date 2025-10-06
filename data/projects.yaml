@@ -1,0 +1,17 @@
+projects:
+- title: "Analysis on Gaming trends"
+  subtitle: "Some University"
+  date: "2024"
+  details: |
+    Lorem ipsum dolor sit amet
+
+- title: "Air Pollution Monitoring and Forecasting"
+  subtitle: "mertbakir.gitlab.io/resume"
+  link: "https://gitlab.com/mertbakir/resume-a4"
+  date: "2024"
+  details: |
+    Bring CI/CD to your resume using YAML and Git."
+  links:
+  - title: Available in GitLab
+    url: https://gitlab.com/mertbakir/resume-a4
+    icon: fab fa-gitlab

@@ -1,0 +1,82 @@
+about:
+  name: Hemanath
+  tagline: Data Scientist
+  phone: "5203906563"
+  email: hemanath@arizona.edu
+  links:
+    - title: /in/mertbakir
+      url: https://tr.linkedin.com/in/mertbakir
+      icon: fab fa-linkedin
+    - title: mertbakir
+      url: https://gitlab.com/mertbakir/
+      icon: fab fa-gitlab
+    - title: mertbakir
+      url: https://github.com/mertbakir
+      icon: fab fa-github
+  details: |
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus ornare sollicitudin fringilla.
+    Aenean nec volutpat arcu. Maecenas quis tempus risus. Curabitur condimentum ligula in erat pharetra porta.
+
+    Nam suscipit nisi a bibendum lacinia.
+
+
+skills:
+  - groupName: Databases & Visualization
+    list:
+      - Grafana - Kibana - PowerBI
+      - InfluxDB - TICK Stack
+
+  - groupName: Data Analysis & Analytics
+    list:
+      - Python - R - SQL
+      - Excel - Minitab - SPSS
+      - GAMS - PuLP - OR Tools
+
+  - groupName: Programming & Systems
+    list:
+      - C# - Git - Docker - Python
+      - Linux - CentOS RHEL
+
+interests:
+  - Data Science
+  - AI Applications
+  - Reinforcement Learning
+
+languages:
+  - name: Tamil
+    level: Native
+
+  - name: English
+    level: Professional
+    certificates:
+      - "YDS: 86.25 - 2018"
+      - "TOEFL: 109 - 2021"
+
+# This will use the default widget: "details-list"
+awards:
+  - title: "First Prize in VIT Bhopal for Best Project"
+    date: "2023"
+    subtitle: "A Decision Support System for 3D Cutting Problem"
+    #details: |
+    #   - add more here if you like to.
+    #   - or just comment out/delete the field.
+    links:
+      - title: example
+        url: https://mertbakir.gitlab.io
+        icon: fas fa-bolt
+        prefix: "This is an " # use quotation marks if you want to pass the tailing space.
+      - title: second link.
+        url: https://esdfdsfdsf
+        icon: "-" # you can get rid of the icon by entering dummy text
+        prefix: "omg"
+
+certificates:
+  - title: "Data Science"
+    subtitle: Coursera
+    date: "2021"
+    link: https://xkcd.com/605/ # This link will be on title level.
+
+  - title: "AZ 900"
+    subtitle: Microsoft
+    date: "2022"
+    link: https://xkcd.com/388/

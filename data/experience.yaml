@@ -1,0 +1,22 @@
+- company: LTIMindtree
+  roles:
+    - role: Data Engineer
+      details: |
+        -	Designed and implemented efficient data pipelines and integration solutions using IICS and Control-M, enhancing data flow and process automation. Engineered and developed scalable data pipeline solutions leveraging SQL, Python, IICS, and Snowflake, optimizing data processing and management.
+        -	Architected and automated data pipelines in Control-M, creating to ensure robust, fault-tolerant, and reliable data workflows resulting in cost saving of $103,357/year achieving 90% efficiency in reducing the man power.
+      date: 07.2022 - 07.2024
+
+- company: ACT Lab, University of Arizona
+  page: 1
+  roles: 
+    - role: Graduate Researcher
+      tools: NLP, RAG, Reinforcement Learning
+      details: |
+        - Integrated Transformer-based change-point detection into the Option-Critic architecture to automate subgoal
+        discovery in Hierarchical Reinforcement Learning.
+        - Improved option diversity and termination accuracy by supervising intra-option learning with CPD-aligned
+        signals and structured trajectory segmentation enabling efficient and interpretable multi-level policy learning.
+        - Building an interactive avatar model leveraging Natural Language Processing (NLP) and Retrieval-
+        Augmented Generation (RAG) to classify and assess behavioral cues in children with autism.
+      date: 01.2025 - Present
+    
